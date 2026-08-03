@@ -4,7 +4,7 @@
 
 Looking for the latest version?
 
-🌐 Live Website: https://nakul-tools-main.vercel.app
+🌐 Live Website: https://nakultools.vercel.app
 
 📂 GitHub Repository: https://github.com/nakulsh02/NakulTools»
 
@@ -76,7 +76,7 @@ This repository contains the original Version 1 release of NakulTools.
 
 Latest Version Website
 
-https://nakul-tools-main.vercel.app
+https://nakultools.vercel.app
 
 Latest Version Repository
 
